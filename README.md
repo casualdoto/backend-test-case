@@ -1,5 +1,41 @@
 # Тестовое задание backend разработчик UTF.tech
 
+## Локальный запуск
+
+Создайте и активируйте окружение Python 3.12 из корня проекта.
+
+**Windows (PowerShell)**
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+**Linux**
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
+
+В активированном окружении выполните следующие команды.
+
+```sh
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+
+Меню доступно по адресу [http://127.0.0.1:8000/api/v1/foods/](http://127.0.0.1:8000/api/v1/foods/). Пустая база возвращает `[]`.
+
+## Тесты
+
+```sh
+python manage.py test
+```
+
+## Условие задания
+
 Стек Django\DRF
 
 Даны модели "Категория Блюд" и "Блюдо" для ресторана.
